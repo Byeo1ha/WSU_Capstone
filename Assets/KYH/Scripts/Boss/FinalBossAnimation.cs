@@ -9,9 +9,11 @@ public class FinalBossAnimation : MonoBehaviour
 
     private readonly int comboState = Animator.StringToHash("Base Layer.ComboPattern.FinalBoss_Combo");
     private readonly int tripleSlashState = Animator.StringToHash("Base Layer.TripleSlashPattern.FinalBossTrippleSlash");
+    private readonly int boundSlashState = Animator.StringToHash("Base Layer.BoundSlash.FinalBossBoundSlash");
     
     public bool CanPlayCombo => isActiveAndEnabled && animator != null && animator.isActiveAndEnabled && animator.HasState(0, comboState);
     public bool CanPlayTripleSlash => isActiveAndEnabled && animator != null && animator.isActiveAndEnabled && animator.HasState(0, tripleSlashState);
+    public bool CanPlayBoundSlash => isActiveAndEnabled && animator != null && animator.isActiveAndEnabled && animator.HasState(0, boundSlashState);
 
     public bool HasComboClipEnded
     {
@@ -144,5 +146,40 @@ public class FinalBossAnimation : MonoBehaviour
             return;
 
         animator.SetTrigger("CancelTripleSlash");
+    }
+
+    public void StartBoundSlashAnim()
+    {
+        if (!CanPlayBoundSlash)
+            return;
+
+        animator.ResetTrigger("FinishBoundSlash");
+        animator.ResetTrigger("CancelBoundSlash");
+        animator.ResetTrigger("StartBoundSlash");
+        animator.SetTrigger("StartBoundSlash");
+    }
+
+    public void FinishBoundSlashAnim()
+    {
+        if (animator == null || !animator.isActiveAndEnabled)
+            return;
+
+        animator.ResetTrigger("StartBoundSlash");
+        animator.ResetTrigger("CancelBoundSlash");
+        animator.SetTrigger("FinishBoundSlash");
+    }
+
+    public void CancelBoundSlashAnim()
+    {
+        if (animator == null)
+            return;
+
+        animator.ResetTrigger("StartBoundSlash");
+        animator.ResetTrigger("FinishBoundSlash");
+
+        if (!animator.isActiveAndEnabled)
+            return;
+
+        animator.SetTrigger("CancelBoundSlash");
     }
 }
