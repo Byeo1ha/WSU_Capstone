@@ -10,10 +10,12 @@ public class FinalBossAnimation : MonoBehaviour
     private readonly int comboState = Animator.StringToHash("Base Layer.ComboPattern.FinalBoss_Combo");
     private readonly int tripleSlashState = Animator.StringToHash("Base Layer.TripleSlashPattern.FinalBossTrippleSlash");
     private readonly int boundSlashState = Animator.StringToHash("Base Layer.BoundSlash.FinalBossBoundSlash");
+    private readonly int upSlashState = Animator.StringToHash("Base Layer.UpSlash.FinalBossUpSlash");
     
     public bool CanPlayCombo => isActiveAndEnabled && animator != null && animator.isActiveAndEnabled && animator.HasState(0, comboState);
     public bool CanPlayTripleSlash => isActiveAndEnabled && animator != null && animator.isActiveAndEnabled && animator.HasState(0, tripleSlashState);
     public bool CanPlayBoundSlash => isActiveAndEnabled && animator != null && animator.isActiveAndEnabled && animator.HasState(0, boundSlashState);
+    public bool CanPlayUpSlash => isActiveAndEnabled && animator != null && animator.isActiveAndEnabled && animator.HasState(0, upSlashState);
 
     public bool HasComboClipEnded
     {
@@ -146,6 +148,41 @@ public class FinalBossAnimation : MonoBehaviour
             return;
 
         animator.SetTrigger("CancelTripleSlash");
+    }
+
+    public void StartUpSlashAnim()
+    {
+        if (!CanPlayUpSlash)
+            return;
+
+        animator.ResetTrigger("FinishUpSlash");
+        animator.ResetTrigger("CancelUpSlash");
+        animator.ResetTrigger("StartUpSlash");
+        animator.SetTrigger("StartUpSlash");
+    }
+
+    public void FinishUpSlashAnim()
+    {
+        if (animator == null || !animator.isActiveAndEnabled)
+            return;
+
+        animator.ResetTrigger("StartUpSlash");
+        animator.ResetTrigger("CancelUpSlash");
+        animator.SetTrigger("FinishUpSlash");
+    }
+
+    public void CancelUpSlashAnim()
+    {
+        if (animator == null)
+            return;
+
+        animator.ResetTrigger("StartUpSlash");
+        animator.ResetTrigger("FinishUpSlash");
+
+        if (!animator.isActiveAndEnabled)
+            return;
+
+        animator.SetTrigger("CancelUpSlash");
     }
 
     public void StartBoundSlashAnim()

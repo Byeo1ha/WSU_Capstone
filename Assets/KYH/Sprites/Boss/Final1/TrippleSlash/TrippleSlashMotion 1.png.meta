@@ -1,0 +1,687 @@
+fileFormatVersion: 2
+guid: fa7223fd8243dd54abdd1b6bcb3a284e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6572147530280249002
+    second: TrippleSlashMotion 1_0
+  - first:
+      213: -1010397844897083386
+    second: TrippleSlashMotion 1_1
+  - first:
+      213: 4941566747544023824
+    second: TrippleSlashMotion 1_2
+  - first:
+      213: -4349454656166584666
+    second: TrippleSlashMotion 1_3
+  - first:
+      213: 8890048284344985947
+    second: TrippleSlashMotion 1_4
+  - first:
+      213: -8755050916926350189
+    second: TrippleSlashMotion 1_5
+  - first:
+      213: 8068710610434768272
+    second: TrippleSlashMotion 1_6
+  - first:
+      213: -3456261108958116042
+    second: TrippleSlashMotion 1_7
+  - first:
+      213: -8411760904679528259
+    second: TrippleSlashMotion 1_8
+  - first:
+      213: -2866486404744253274
+    second: TrippleSlashMotion 1_9
+  - first:
+      213: -5732643076980953432
+    second: TrippleSlashMotion 1_10
+  - first:
+      213: -6829081574259398630
+    second: TrippleSlashMotion 1_11
+  - first:
+      213: -1724997842847434170
+    second: TrippleSlashMotion 1_12
+  - first:
+      213: 6101665941650819087
+    second: TrippleSlashMotion 1_13
+  - first:
+      213: 2526670789859175236
+    second: TrippleSlashMotion 1_14
+  - first:
+      213: -8770931502354027662
+    second: TrippleSlashMotion 1_15
+  - first:
+      213: -3116215599770717474
+    second: TrippleSlashMotion 1_16
+  - first:
+      213: -6868478206819634292
+    second: TrippleSlashMotion 1_17
+  - first:
+      213: 8445784129628747852
+    second: TrippleSlashMotion 1_18
+  - first:
+      213: -6377420164166234110
+    second: TrippleSlashMotion 1_19
+  - first:
+      213: 3920996588832681112
+    second: TrippleSlashMotion 1_20
+  - first:
+      213: -7968147662045273175
+    second: TrippleSlashMotion 1_21
+  - first:
+      213: -6042639952186740240
+    second: TrippleSlashMotion 1_22
+  - first:
+      213: 7504711161169627918
+    second: TrippleSlashMotion 1_23
+  - first:
+      213: 6940362444326672164
+    second: TrippleSlashMotion 1_24
+  - first:
+      213: -4030637737615697140
+    second: TrippleSlashMotion 1_25
+  - first:
+      213: -7560375014050247309
+    second: TrippleSlashMotion 1_26
+  - first:
+      213: -5670558269367128011
+    second: TrippleSlashMotion 1_27
+  - first:
+      213: 2514197448586818524
+    second: TrippleSlashMotion 1_28
+  - first:
+      213: -7494611329950834713
+    second: TrippleSlashMotion 1_29
+  - first:
+      213: 3355572473118671834
+    second: TrippleSlashMotion 1_30
+  - first:
+      213: -7591121900605551345
+    second: TrippleSlashMotion 1_31
+  - first:
+      213: -4137175663664988797
+    second: TrippleSlashMotion 1_32
+  - first:
+      213: 8528008265036343041
+    second: TrippleSlashMotion 1_33
+  - first:
+      213: 8396301692680803075
+    second: TrippleSlashMotion 1_34
+  - first:
+      213: -6489520685994046079
+    second: TrippleSlashMotion 1_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 48
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TrippleSlashMotion 1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 185
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa6a0d9ab55f43b50800000000000000
+      internalID: 6572147530280249002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrippleSlashMotion 1_1
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 0
+        width: 185
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 600d61d63885af1f0800000000000000
+      internalID: -1010397844897083386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrippleSlashMotion 1_2
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 0
+        width: 185
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0137e3d76c8f39440800000000000000
+      internalID: 4941566747544023824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrippleSlashMotion 1_3
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 0
+        width: 185
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ae958cd802a3a3c0800000000000000
+      internalID: -4349454656166584666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrippleSlashMotion 1_4
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 0
+        width: 185
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b59247820dbcf5b70800000000000000
+      internalID: 8890048284344985947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrippleSlashMotion 1_5
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 0
+        width: 185
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39c952ac39fcf7680800000000000000
+      internalID: -8755050916926350189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrippleSlashMotion 1_6
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 0
+        width: 185
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09db362ec81d9ff60800000000000000
+      internalID: 8068710610434768272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrippleSlashMotion 1_7
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 0
+        width: 185
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 637cd8d55d4e800d0800000000000000
+      internalID: -3456261108958116042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrippleSlashMotion 1_8
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 0
+        width: 185
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db8ee0d460c634b80800000000000000
+      internalID: -8411760904679528259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrippleSlashMotion 1_9
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 0
+        width: 185
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a07bbb5dc13838d0800000000000000
+      internalID: -2866486404744253274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrippleSlashMotion 1_10
+      rect:
+        serializedVersion: 2
+        x: 1850
+        y: 0
+        width: 185
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aea27c8e7f8170b0800000000000000
+      internalID: -5732643076980953432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrippleSlashMotion 1_11
+      rect:
+        serializedVersion: 2
+        x: 2035
+        y: 0
+        width: 185
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a186a108d7a3a31a0800000000000000
+      internalID: -6829081574259398630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrippleSlashMotion 1_12
+      rect:
+        serializedVersion: 2
+        x: 2220
+        y: 0
+        width: 185
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64a73c2f9939f08e0800000000000000
+      internalID: -1724997842847434170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrippleSlashMotion 1_13
+      rect:
+        serializedVersion: 2
+        x: 2405
+        y: 0
+        width: 185
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f08423e88d87da450800000000000000
+      internalID: 6101665941650819087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrippleSlashMotion 1_14
+      rect:
+        serializedVersion: 2
+        x: 2590
+        y: 0
+        width: 185
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44b69ed42b9801320800000000000000
+      internalID: 2526670789859175236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrippleSlashMotion 1_15
+      rect:
+        serializedVersion: 2
+        x: 2775
+        y: 0
+        width: 185
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27ba7ecd444674680800000000000000
+      internalID: -8770931502354027662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrippleSlashMotion 1_16
+      rect:
+        serializedVersion: 2
+        x: 2960
+        y: 0
+        width: 185
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed2b2242c6af0c4d0800000000000000
+      internalID: -3116215599770717474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrippleSlashMotion 1_17
+      rect:
+        serializedVersion: 2
+        x: 3145
+        y: 0
+        width: 185
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c83f00f26734ea0a0800000000000000
+      internalID: -6868478206819634292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrippleSlashMotion 1_18
+      rect:
+        serializedVersion: 2
+        x: 3330
+        y: 0
+        width: 185
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4837201be3753570800000000000000
+      internalID: 8445784129628747852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrippleSlashMotion 1_19
+      rect:
+        serializedVersion: 2
+        x: 3515
+        y: 0
+        width: 185
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2005573562ade77a0800000000000000
+      internalID: -6377420164166234110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3f2f5a9132e897040929ac5f8f384ca7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":185.0,"y":116.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      TrippleSlashMotion 1_0: 6572147530280249002
+      TrippleSlashMotion 1_1: -1010397844897083386
+      TrippleSlashMotion 1_10: -5732643076980953432
+      TrippleSlashMotion 1_11: -6829081574259398630
+      TrippleSlashMotion 1_12: -1724997842847434170
+      TrippleSlashMotion 1_13: 6101665941650819087
+      TrippleSlashMotion 1_14: 2526670789859175236
+      TrippleSlashMotion 1_15: -8770931502354027662
+      TrippleSlashMotion 1_16: -3116215599770717474
+      TrippleSlashMotion 1_17: -6868478206819634292
+      TrippleSlashMotion 1_18: 8445784129628747852
+      TrippleSlashMotion 1_19: -6377420164166234110
+      TrippleSlashMotion 1_2: 4941566747544023824
+      TrippleSlashMotion 1_3: -4349454656166584666
+      TrippleSlashMotion 1_4: 8890048284344985947
+      TrippleSlashMotion 1_5: -8755050916926350189
+      TrippleSlashMotion 1_6: 8068710610434768272
+      TrippleSlashMotion 1_7: -3456261108958116042
+      TrippleSlashMotion 1_8: -8411760904679528259
+      TrippleSlashMotion 1_9: -2866486404744253274
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

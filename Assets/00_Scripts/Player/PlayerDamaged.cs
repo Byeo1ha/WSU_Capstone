@@ -67,6 +67,11 @@ public class PlayerDamaged : MonoBehaviour, IDamageable
 
     public void TakeDamage(int damage, float extraHorizontalImpulse)
     {
+        TakeDamage(damage, extraHorizontalImpulse, 0f);
+    }
+
+    public void TakeDamage(int damage, float extraHorizontalImpulse, float extraVerticalImpulse)
+    {
         playerAttributes.Damaged(damage);
         Debug.Log($"{damage} 피해를 입었습니다! 남은 체력 {playerAttributes.Hp}");
 
@@ -83,7 +88,8 @@ public class PlayerDamaged : MonoBehaviour, IDamageable
 
         float horizontalImpulse = upOffset + Mathf.Max(0f, extraHorizontalImpulse);
         rigid.AddForce(Vector2.left * direct * horizontalImpulse, ForceMode2D.Impulse);
-        rigid.AddForce(Vector2.up * backOffset, ForceMode2D.Impulse);
+        float verticalImpulse = backOffset + Mathf.Max(0f, extraVerticalImpulse);
+        rigid.AddForce(Vector2.up * verticalImpulse, ForceMode2D.Impulse);
 
         hitFlashEffect.PlayHitFlash();
 
