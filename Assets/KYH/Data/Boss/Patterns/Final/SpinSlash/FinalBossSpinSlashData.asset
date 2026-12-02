@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 061e86e2d0f25f446a5c4ff553a146ef, type: 3}
+  m_Name: FinalBossSpinSlashData
+  m_EditorClassIdentifier: Assembly-CSharp::FinalBossSpinSlashData
+  approachDistance: 5
+  chaseDuration: 5
+  maxMoveSpeed: 5
+  acceleration: 8
+  turnDeceleration: 6
+  spinDamage: 6
+  damageInterval: 1
+  spinAttackSize: {x: 2, y: 2}
+  finishDamage: 8
+  finishAttackSize: {x: 2, y: 1.5}
+  finishAttackOffset: {x: 1, y: 0}
