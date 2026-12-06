@@ -1,0 +1,652 @@
+fileFormatVersion: 2
+guid: 8f9c4b50757156a4488a2bd87b0b973c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7716039664149495533
+    second: RushComboMotion_0
+  - first:
+      213: 4904150786713641341
+    second: RushComboMotion_1
+  - first:
+      213: 7407990883497154986
+    second: RushComboMotion_2
+  - first:
+      213: -8682167603361808662
+    second: RushComboMotion_3
+  - first:
+      213: 598325050748784727
+    second: RushComboMotion_4
+  - first:
+      213: -5095687292443467472
+    second: RushComboMotion_5
+  - first:
+      213: -2037420751703619997
+    second: RushComboMotion_6
+  - first:
+      213: 5216001528271688375
+    second: RushComboMotion_7
+  - first:
+      213: 1721183079261493070
+    second: RushComboMotion_8
+  - first:
+      213: -1522038089936826400
+    second: RushComboMotion_9
+  - first:
+      213: -8226354059369886500
+    second: RushComboMotion_10
+  - first:
+      213: 2157671452914060395
+    second: RushComboMotion_11
+  - first:
+      213: -6990377442814621040
+    second: RushComboMotion_12
+  - first:
+      213: 8222845890763180953
+    second: RushComboMotion_13
+  - first:
+      213: -3359561965474914550
+    second: RushComboMotion_14
+  - first:
+      213: 6784746348205602275
+    second: RushComboMotion_15
+  - first:
+      213: -5692206124927128621
+    second: RushComboMotion_16
+  - first:
+      213: -1578182105091731784
+    second: RushComboMotion_17
+  - first:
+      213: -5669002016460252713
+    second: RushComboMotion_18
+  - first:
+      213: -8180190965732648698
+    second: RushComboMotion_19
+  - first:
+      213: 3651729325130238841
+    second: RushComboMotion_20
+  - first:
+      213: -5986709207841438884
+    second: RushComboMotion_21
+  - first:
+      213: 1128571647086698508
+    second: RushComboMotion_22
+  - first:
+      213: -6068303981097421671
+    second: RushComboMotion_23
+  - first:
+      213: -6468927212811440322
+    second: RushComboMotion_24
+  - first:
+      213: 731942843018688579
+    second: RushComboMotion_25
+  - first:
+      213: 1888010108172701093
+    second: RushComboMotion_26
+  - first:
+      213: 4779419857736828620
+    second: RushComboMotion_27
+  - first:
+      213: -3038052572788585642
+    second: RushComboMotion_28
+  - first:
+      213: 744480244125527743
+    second: RushComboMotion_29
+  - first:
+      213: -8628139134341146313
+    second: RushComboMotion_30
+  - first:
+      213: -8978697790014867450
+    second: RushComboMotion_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 48
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: RushComboMotion_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 204
+        height: 127
+      alignment: 9
+      pivot: {x: 0.48, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3118b898ece1be490800000000000000
+      internalID: -7716039664149495533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RushComboMotion_1
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 0
+        width: 204
+        height: 127
+      alignment: 9
+      pivot: {x: 0.46, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d71e40f382b0f0440800000000000000
+      internalID: 4904150786713641341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RushComboMotion_2
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 0
+        width: 204
+        height: 127
+      alignment: 9
+      pivot: {x: 0.46, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa91e2695787ec660800000000000000
+      internalID: 7407990883497154986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RushComboMotion_3
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 0
+        width: 204
+        height: 127
+      alignment: 9
+      pivot: {x: 0.46, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeef639909eb28780800000000000000
+      internalID: -8682167603361808662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RushComboMotion_4
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 0
+        width: 204
+        height: 127
+      alignment: 9
+      pivot: {x: 0.46, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 750591ea67dad4800800000000000000
+      internalID: 598325050748784727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RushComboMotion_5
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 0
+        width: 204
+        height: 127
+      alignment: 9
+      pivot: {x: 0.46, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0316f67d76b7849b0800000000000000
+      internalID: -5095687292443467472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RushComboMotion_6
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 0
+        width: 204
+        height: 127
+      alignment: 9
+      pivot: {x: 0.46, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36642bcfe90a9b3e0800000000000000
+      internalID: -2037420751703619997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RushComboMotion_7
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 0
+        width: 204
+        height: 127
+      alignment: 9
+      pivot: {x: 0.46, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b2578021c5f26840800000000000000
+      internalID: 5216001528271688375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RushComboMotion_8
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 0
+        width: 204
+        height: 127
+      alignment: 9
+      pivot: {x: 0.46, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e475bc034eed2e710800000000000000
+      internalID: 1721183079261493070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RushComboMotion_9
+      rect:
+        serializedVersion: 2
+        x: 1836
+        y: 0
+        width: 204
+        height: 127
+      alignment: 9
+      pivot: {x: 0.46, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ef83badb62a0eae0800000000000000
+      internalID: -1522038089936826400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RushComboMotion_10
+      rect:
+        serializedVersion: 2
+        x: 2040
+        y: 0
+        width: 204
+        height: 127
+      alignment: 9
+      pivot: {x: 0.46, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdc4aae619e16dd80800000000000000
+      internalID: -8226354059369886500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RushComboMotion_11
+      rect:
+        serializedVersion: 2
+        x: 2244
+        y: 0
+        width: 204
+        height: 127
+      alignment: 9
+      pivot: {x: 0.46, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6c81fc21c691fd10800000000000000
+      internalID: 2157671452914060395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RushComboMotion_12
+      rect:
+        serializedVersion: 2
+        x: 2448
+        y: 0
+        width: 204
+        height: 127
+      alignment: 9
+      pivot: {x: 0.46, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09a812b90c03dfe90800000000000000
+      internalID: -6990377442814621040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RushComboMotion_13
+      rect:
+        serializedVersion: 2
+        x: 2652
+        y: 0
+        width: 204
+        height: 127
+      alignment: 9
+      pivot: {x: 0.46, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99b48b965ca6d1270800000000000000
+      internalID: 8222845890763180953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RushComboMotion_14
+      rect:
+        serializedVersion: 2
+        x: 2856
+        y: 0
+        width: 204
+        height: 127
+      alignment: 9
+      pivot: {x: 0.46, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0f54fe21307061d0800000000000000
+      internalID: -3359561965474914550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RushComboMotion_15
+      rect:
+        serializedVersion: 2
+        x: 3060
+        y: 0
+        width: 204
+        height: 127
+      alignment: 9
+      pivot: {x: 0.46, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e57ce74bd2482e50800000000000000
+      internalID: 6784746348205602275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RushComboMotion_16
+      rect:
+        serializedVersion: 2
+        x: 3264
+        y: 0
+        width: 204
+        height: 127
+      alignment: 9
+      pivot: {x: 0.46, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3db6a6f10b83101b0800000000000000
+      internalID: -5692206124927128621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RushComboMotion_17
+      rect:
+        serializedVersion: 2
+        x: 3468
+        y: 0
+        width: 204
+        height: 127
+      alignment: 9
+      pivot: {x: 0.46, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8be012bacbb291ae0800000000000000
+      internalID: -1578182105091731784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RushComboMotion_18
+      rect:
+        serializedVersion: 2
+        x: 3672
+        y: 0
+        width: 204
+        height: 127
+      alignment: 9
+      pivot: {x: 0.46, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d9d9e1a3b8a351b0800000000000000
+      internalID: -5669002016460252713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 43152065a31be8a4bbc255e58a127682
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":204.0,"y":127.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      RushComboMotion_0: -7716039664149495533
+      RushComboMotion_1: 4904150786713641341
+      RushComboMotion_10: -8226354059369886500
+      RushComboMotion_11: 2157671452914060395
+      RushComboMotion_12: -6990377442814621040
+      RushComboMotion_13: 8222845890763180953
+      RushComboMotion_14: -3359561965474914550
+      RushComboMotion_15: 6784746348205602275
+      RushComboMotion_16: -5692206124927128621
+      RushComboMotion_17: -1578182105091731784
+      RushComboMotion_18: -5669002016460252713
+      RushComboMotion_2: 7407990883497154986
+      RushComboMotion_3: -8682167603361808662
+      RushComboMotion_4: 598325050748784727
+      RushComboMotion_5: -5095687292443467472
+      RushComboMotion_6: -2037420751703619997
+      RushComboMotion_7: 5216001528271688375
+      RushComboMotion_8: 1721183079261493070
+      RushComboMotion_9: -1522038089936826400
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
