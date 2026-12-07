@@ -256,7 +256,8 @@ public class FinalBossRushComboPattern : BossAttackPattern, IBossApproachRange
         lastHitPosition = bossBody.position;
         dashWarning?.Hide();
         bossAnimation.StartAfterimage(hitNumber, attackDirection,
-            startX, destinationX, data.AfterimageDistance);
+            startX, destinationX, data.AfterimageDistance,
+            hitNumber == 2 ? data.SecondAfterimageOffsetX : 0f);
 
         CheckDashDamage();
 
@@ -292,7 +293,7 @@ public class FinalBossRushComboPattern : BossAttackPattern, IBossApproachRange
         float startX = bossBody.position.x;
         float limitX = attackDirection < 0 ? leftDashLimit.position.x : rightDashLimit.position.x;
         float availableDistance = Mathf.Max(0f, (limitX - startX) * attackDirection);
-        return startX + attackDirection * Mathf.Min(data.DashDistance, availableDistance);
+        return startX + attackDirection * Mathf.Min(data.GetDashDistance(hitNumber), availableDistance);
     }
 
     private void CheckDashDamage()

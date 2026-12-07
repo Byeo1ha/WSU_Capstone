@@ -2091,7 +2091,7 @@ MonoBehaviour:
   - {fileID: 1808303668}
   - {fileID: 1808303672}
   priorityPatterns: []
-  autoStartPatterns: 0
+  autoStartPatterns: 1
   immediateAttackChance: 0.2
   initialActionDelay: 2
   excludeLastPattern: 1
@@ -2355,6 +2355,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FinalBossRushComboAnimation
   afterimageRenderer: {fileID: 802961549}
+  secondAfterimage: {fileID: 7052361117807592928, guid: c4f05540259974146908d69d1fa11b1b, type: 3}
   thirdAfterimage: {fileID: -7258428539171891336, guid: 65cc65dc04d5ce040a586638492962cb, type: 3}
   fourthAfterimage: {fileID: -5095244331760330933, guid: 65cc65dc04d5ce040a586638492962cb, type: 3}
   originalFacesRight: 1
@@ -2698,7 +2699,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 4
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
+  m_Sprite: {fileID: 2747332459064060884, guid: 02e2f140f2319024abd0379a440ad396, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0

@@ -3079,7 +3079,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2540bc9c2ea15a34894c7f00efe84feb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StageClear
-  nextSceneName: Act6
+  nextSceneName: SampleAct
   nextSceneTime: 3
 --- !u!4 &1538479783
 Transform:

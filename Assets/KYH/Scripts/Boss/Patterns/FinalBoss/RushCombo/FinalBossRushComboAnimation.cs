@@ -5,13 +5,14 @@ public class FinalBossRushComboAnimation : MonoBehaviour
 {
     [Header("보스의 직접 자식인 잔상 Renderer")]
     [SerializeField] private SpriteRenderer afterimageRenderer;
+    [SerializeField] private Sprite secondAfterimage;
     [SerializeField] private Sprite thirdAfterimage;
     [SerializeField] private Sprite fourthAfterimage;
     [SerializeField] private bool originalFacesRight = true;
 
     private Animator bossAnimator;
     private SpriteRenderer bossRenderer;
-    private readonly Sprite[] spriteCopies = new Sprite[2];
+    private readonly Sprite[] spriteCopies = new Sprite[3];
     private readonly Vector2[] clipVertices = new Vector2[4];
     private readonly ushort[] clipTriangles = { 0, 1, 2, 2, 3, 0 };
     private readonly int[] states = new int[4];
@@ -26,6 +27,7 @@ public class FinalBossRushComboAnimation : MonoBehaviour
     private float boundaryX;
     private float destinationX;
     private float effectDistance;
+    private float effectOffsetX;
 
     public bool CanPlay
     {
@@ -34,7 +36,7 @@ public class FinalBossRushComboAnimation : MonoBehaviour
             if (!isActiveAndEnabled || bossAnimator == null || !bossAnimator.isActiveAndEnabled ||
                 afterimageRenderer == null || !afterimageRenderer.gameObject.activeInHierarchy ||
                 afterimageRenderer.transform.parent != transform ||
-                spriteCopies[0] == null || spriteCopies[1] == null)
+                spriteCopies[0] == null || spriteCopies[1] == null || spriteCopies[2] == null)
                 return false;
 
             foreach (int state in states)
@@ -55,11 +57,14 @@ public class FinalBossRushComboAnimation : MonoBehaviour
         for (int i = 0; i < states.Length; i++)
             states[i] = Animator.StringToHash("Base Layer.RushCombo.RushCombo_" + (i + 1));
 
+        if (secondAfterimage != null)
+            spriteCopies[0] = Instantiate(secondAfterimage);
+
         if (thirdAfterimage != null)
-            spriteCopies[0] = Instantiate(thirdAfterimage);
+            spriteCopies[1] = Instantiate(thirdAfterimage);
 
         if (fourthAfterimage != null)
-            spriteCopies[1] = Instantiate(fourthAfterimage);
+            spriteCopies[2] = Instantiate(fourthAfterimage);
 
         if (afterimageRenderer != null && afterimageRenderer.gameObject != gameObject)
         {
@@ -119,18 +124,20 @@ public class FinalBossRushComboAnimation : MonoBehaviour
         EndAnimation("CancelRushCombo");
     }
 
-    public void StartAfterimage(int hitNumber, int direction, float startX, float endX, float distance)
+    public void StartAfterimage(int hitNumber, int direction, float startX, float endX,
+        float distance, float offsetX = 0f)
     {
         HideAfterimage();
 
-        if ((hitNumber != 3 && hitNumber != 4) || !CanPlay || Mathf.Abs(endX - startX) <= 0.001f)
+        if (hitNumber < 2 || hitNumber > 4 || !CanPlay || Mathf.Abs(endX - startX) <= 0.001f)
             return;
 
-        afterimageIndex = hitNumber - 3;
+        afterimageIndex = hitNumber - 2;
         afterimageDirection = direction < 0 ? -1 : 1;
         boundaryX = startX;
         destinationX = endX;
         effectDistance = Mathf.Max(0f, distance);
+        effectOffsetX = offsetX;
         afterimageRenderer.sprite = spriteCopies[afterimageIndex];
         afterimageRenderer.flipX = (afterimageDirection > 0) != originalFacesRight;
         showAfterimage = true;
@@ -155,7 +162,7 @@ public class FinalBossRushComboAnimation : MonoBehaviour
         }
 
         Vector3 position = originalAfterimagePosition;
-        position.x *= afterimageDirection;
+        position.x = (position.x + effectOffsetX) * afterimageDirection;
         position.x -= afterimageDirection * Mathf.Sin(progress * Mathf.PI) * effectDistance;
         afterimageRenderer.transform.localPosition = position;
         afterimageRenderer.transform.rotation = Quaternion.identity;

@@ -16,7 +16,7 @@ MonoBehaviour:
   forwardRatio: 0.5
   jumpHeight: 4
   diveSpeed: 12
-  staggerImmunityDuration: 1
+  staggerImmunityDuration: 0.1
   hitHorizontalSpeed: 3
   hitUpwardSpeed: 4
   damage: 14

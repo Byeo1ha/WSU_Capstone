@@ -14,11 +14,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FinalBossRushComboData
   approachDistance: 3
   windupDuration: 0.5
-  dashDistance: 4
+  firstDashDistance: 4
+  secondDashDistance: 4
+  thirdDashDistance: 4
+  fourthDashDistance: 4
   dashDuration: 0.65
   damage: 6
   hitboxSize: {x: 1, y: 1.5}
   hitboxOffsetY: 0
-  afterimageDistance: 1
+  afterimageDistance: 0.2
+  secondAfterimageOffsetX: 0.5
   warningHeight: 1.5
   warningOffsetY: 0
