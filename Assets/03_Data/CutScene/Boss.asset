@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: Boss
   m_EditorClassIdentifier: Assembly-CSharp::CutsceneSpeakerData
   displayName: ???
-  portrait: {fileID: 21300000, guid: 238b2112cf9acb5459bbb2fd7cf91cdd, type: 3}
+  portrait: {fileID: 21300000, guid: 6cc229072f3ef43419502fc45f9970d2, type: 3}
